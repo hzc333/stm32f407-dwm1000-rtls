@@ -1,0 +1,15 @@
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+gyro\timers.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gyro\timers.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stddef.h
+gyro\timers.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+gyro\timers.o: ../Core/Inc/FreeRTOSConfig.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+gyro\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h

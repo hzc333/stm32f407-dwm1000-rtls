@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "main.h": "c"
+    },
+    "cmake.sourceDirectory": "D:/Sensor/GYRO/Drivers/CMSIS/NN",
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

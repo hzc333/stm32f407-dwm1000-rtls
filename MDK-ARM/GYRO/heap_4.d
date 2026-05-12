@@ -1,0 +1,13 @@
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+gyro\heap_4.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gyro\heap_4.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stddef.h
+gyro\heap_4.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+gyro\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gyro\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

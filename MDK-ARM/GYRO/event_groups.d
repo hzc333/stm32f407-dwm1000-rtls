@@ -1,0 +1,15 @@
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+gyro\event_groups.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gyro\event_groups.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stddef.h
+gyro\event_groups.o: C:\Keil5\Keil5_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+gyro\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+gyro\event_groups.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h

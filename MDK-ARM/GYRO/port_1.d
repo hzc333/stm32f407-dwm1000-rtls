@@ -1,0 +1,12 @@
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gyro\port_1.o: D:\Keil5\ARM\ARMCOMPILER506\Bin\..\include\stddef.h
+gyro\port_1.o: D:\Keil5\ARM\ARMCOMPILER506\Bin\..\include\stdint.h
+gyro\port_1.o: ../Core/Inc/FreeRTOSConfig.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gyro\port_1.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
